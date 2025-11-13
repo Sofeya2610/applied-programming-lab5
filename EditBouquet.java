@@ -1,0 +1,12 @@
+public class EditBouquet implements MenuCommand {
+    private FlowerShop flowerShop;
+    public EditBouquet(FlowerShop flowerShop) { this.flowerShop = flowerShop; }
+
+    @Override
+    public void execute() { flowerShop.editBouquet(); }
+
+    @Override
+    public String getDescription() {
+        return "Редагувати букет";
+    }
+}
